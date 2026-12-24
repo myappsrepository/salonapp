@@ -2,5 +2,9 @@
   <Folder Name="/Core/" />
   <Folder Name="/Presentation/">
     <Project Path="Salon.Api/Salon.Api.csproj" />
+    <Project Path="salonapp.web/salonapp.web.esproj">
+      <Build />
+      <Deploy />
+    </Project>
   </Folder>
 </Solution>
