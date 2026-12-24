@@ -1,3 +1,6 @@
 <Solution>
-  <Project Path="Salon.Api/Salon.Api.csproj" />
+  <Folder Name="/Core/" />
+  <Folder Name="/Presentation/">
+    <Project Path="Salon.Api/Salon.Api.csproj" />
+  </Folder>
 </Solution>
