@@ -1,4 +1,6 @@
-namespace SalonApp.Api.Extensions;
+using Microsoft.Extensions.DependencyInjection;
+
+namespace SalonApp.Data.Extensions;
 
 public static class OptionsExtensions
 {

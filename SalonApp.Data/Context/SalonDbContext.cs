@@ -1,6 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 
-namespace SalonApp.Data;
+namespace SalonApp.Data.Context;
 
 public class SalonDbContext(DbContextOptions<SalonDbContext> options) : DbContext(options)
 {

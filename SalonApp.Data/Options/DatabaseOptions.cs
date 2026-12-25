@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace SalonApp.Data;
+namespace SalonApp.Data.Options;
 
 public class DatabaseOptions
 {
