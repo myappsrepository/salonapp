@@ -7,7 +7,7 @@
     <Project Path="SalonApp.Infrastructure/SalonApp.Infrastructure.csproj" Id="77f98d93-10c8-47c7-a7eb-53dbe52e98b4" />
   </Folder>
   <Folder Name="/Presentation/">
-    <Project Path="Salon.Api/Salon.Api.csproj" />
+    <Project Path="Salon.Api/SalonApp.Api.csproj" />
     <Project Path="salonapp.web/salonapp.web.esproj">
       <Build />
       <Deploy />
