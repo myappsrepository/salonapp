@@ -1,5 +1,11 @@
 <Solution>
-  <Folder Name="/Core/" />
+  <Folder Name="/Core/">
+    <Project Path="Salon.BackgroundWorker/SalonApp.BackgroundWorker.csproj" Id="d77096e4-43cd-485b-b74a-66d2c9c1b882" />
+    <Project Path="Salon.Services/SalonApp.Services.csproj" Id="d39dc715-e6d3-4ac5-844b-27072d5b7815" />
+    <Project Path="SalonApp.Data/SalonApp.Data.csproj" Id="81b092ef-c3c1-4fd4-9452-5a40d7fdd503" />
+    <Project Path="SalonApp.Domain/SalonApp.Domain.csproj" Id="9c3a019a-1665-48b9-aec8-bbbcdd1a1f70" />
+    <Project Path="SalonApp.Infrastructure/SalonApp.Infrastructure.csproj" Id="77f98d93-10c8-47c7-a7eb-53dbe52e98b4" />
+  </Folder>
   <Folder Name="/Presentation/">
     <Project Path="Salon.Api/Salon.Api.csproj" />
     <Project Path="salonapp.web/salonapp.web.esproj">
